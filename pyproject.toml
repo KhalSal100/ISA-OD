@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isa-od"
+version = "0.1.0"
+description = "Censored-likelihood forecasting of rail origin-destination estimates"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.13.0",
+    "numpy==1.26.4",
+    "pandas==2.1.4",
+    "scipy==1.11.4",
+    "scikit-learn==1.5.2",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
